@@ -1,0 +1,25 @@
+body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+.custom-card {
+    border-radius: 25px; 
+    border: none;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2); 
+    background-color: white;
+    padding: 20px;
+    }
+
+.btn-hover-effect {
+    transition: all 0.3s ease; 
+    }
+
+.btn-hover-effect:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    filter: brightness(1.1);
+    }

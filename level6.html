@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Level 6 | The Final Gate</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { 
+            height: 100vh; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            background-color: #f3f0ff; 
+        }
+        .card { border-radius: 20px; border: none; }
+        .choice-btn { transition: transform 0.2s; }
+        .choice-btn:hover { transform: scale(1.05); }
+    </style>
+</head>
+<body>
+
+    <div class="card text-center shadow-lg" style="width: 25rem;">
+        <div class="card-body">
+            <h3 class="card-title mb-2">The Final Gate</h3>
+            <p class="text-muted mb-4">Choose the correct path to finish the quest!</p>
+
+            <div class="d-flex justify-content-around mb-4">
+                <button class="btn btn-outline-primary choice-btn" onclick="makeChoice(1)">Path A</button>
+                <button class="btn btn-outline-primary choice-btn" onclick="makeChoice(2)">Path B</button>
+                <button class="btn btn-outline-primary choice-btn" onclick="makeChoice(3)">Path C</button>
+            </div>
+
+            <div id="resultArea" class="p-3 mb-3 rounded" style="min-height: 60px;">
+                <p id="resultMsg" class="fw-bold mb-0"></p>
+            </div>
+
+            <hr>
+
+            <div class="d-flex justify-content-between">
+                <a href="level5.html" class="btn btn-outline-secondary btn-sm">Back</a>
+                <a href="level1.html" class="btn btn-dark btn-sm">Restart Quest</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function makeChoice(pathNumber) {
+            const msg = document.getElementById('resultMsg');
+            const area = document.getElementById('resultArea');
+
+            if (pathNumber === 2) {
+                msg.innerText = "Success! You've completed the Mini-Quest! 🏆";
+                area.style.backgroundColor = "#d3f9d8"; 
+                msg.style.color = "#2b8a3e";
+            } else {
+                msg.innerText = "Try again! That path is blocked.";
+                area.style.backgroundColor = "#fff5f5"; 
+                msg.style.color = "#c92a2a";
+            }
+        }
+    </script>
+
+</body>
+</html>
